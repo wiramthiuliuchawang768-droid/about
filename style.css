@@ -1,0 +1,22 @@
+body{
+    background-image:url(photo.jpg) ;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+section{
+    text-align: center;
+}
+
+.rights h1{
+    font-size: 3rem;
+}
+
+.rights p{
+    font-size: 1.1rem;
+}
+
+.rights a{
+    font-size: 1.3rem;
+}
